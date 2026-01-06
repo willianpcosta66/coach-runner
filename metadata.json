@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Coach Runner",
+  "description": "Seu treinador de corrida pessoal com inteligência artificial. Crie planos de treino personalizados em segundos.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
